@@ -8,7 +8,6 @@
 # 备用下载地址如下
 
 ### http://1080hd.space
-### http://789the.com
 ### http://995tt.pw
 ### http://a9se.com
 ### http://fhd10.xyz
